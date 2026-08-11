@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Pemesanan Pizza</title>
+    <link rel="shortcut icon" href="image.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <h1>Form Pemesanan Pizza</h1>
+        <p><i>PIZZA LEZAT CEPAT KE RUMAH ANDA ~ 👌</i></p>
+
+        <nav>
+            <a href="#menu">Lihat Menu</a>
+            <br>
+            <a href="#order">Pesan Sekarang</a>
+            <br>
+            <a href="#contact">Kontak Kami</a>
+            <br>
+        </nav>
+    </header>
+<!-- section : promo -->
+<section>
+    <h3>Promo Spesial!</h3>
+    <img src="images/promo.jpeg" alt="promo spesial" width="300">
+    <p><mark>DISKON 30%</mark> Dapatkan diskon hingga untuk pemesanan ukuran Besar!</p>
+</section>
+
+<ul>
+    <li>Harganya Murah</li> 
+    <li>mantab</li>
+    <li>cakep</li>
+</ul>
+
+<!-- section: menu -->
+<section id="menu">
+    <h3>Menu Pizza</h3>
+    <table border="1">
+        <tr>
+            <th>Nama</th>
+            <th>Ukuran</th>
+            <th>Harga</th>
+        </tr>
+        <tr>
+            <td>pizza macaroni</td>
+            <td>Large</td>
+            <td>Rp.90.000</td>
+        </tr>
+        <tr>
+            <td>pizza pepperoni</td>
+            <td>medium</td>
+            <td>Rp.87.000</td>
+        </tr>
+        <tr>
+            <td>pizza mushroom</td>
+            <td>medium</td>
+            <td>Rp.75.000</td>
+        </tr>
+        <tr>
+            <td>pizza gaul</td>
+            <td>Large</td>
+            <td>Rp.50.000</td>
+        </tr>
+        <tr>
+            <td>pizza mozarella</td>
+            <td>Large</td>
+            <td>Rp.70.000</td>
+        </tr>
+        <tr>
+            <td>pizza beef</td>
+            <td>Large</td>
+            <td>Rp.95.000</td>
+        </tr>
+    </table>
+</section>
+
+<!-- section : order form -->
+ <section id="order">
+    <h3>Pesan Disini</h3>
+    <form action="https://formspree.io/f/xoeaaodg" method="POST">
+        <label for="Pemesanan">Nama Anda:</label>
+        <input type="text" id="Pemesanan"> <br><br>
+
+        <label for="">Email:</label>
+        <input type="Email" id="Email"><br><br>
+
+        <label for="ukuran">Ukuran Pizza:</label>
+        <select id="ukuran" name="ukuran"> 
+            <option value="">Pilih size</option>
+            <option value="">Small</option>
+            <option value="">Medium</option>
+            <option value="">Large</option>
+
+        </select><br><br>
+
+        <label for="">Pilih Topping</label>
+            <br><input type="checkbox" id="topping" name="topping" value="jamur"> Jamur
+            <br><input type="checkbox" id="topping" name="topping" value="pepperoni"> pepperoni
+            <br><input type="checkbox" id="topping" name="topping" value="sosis"> sosis <br><br>
+
+            <label for="saus">Pilih jenis saus:</label>
+            <br><input type="radio" name="saus" id="saus"> Saus BBQ
+            <br><input type="radio" name="saus" id="saus"> Saus Keju
+            <br><input type="radio" name="saus" id="saus"> Saus Black pepper <br><br>
+
+            <label for="catatan">Catatan:</label>
+            <br><textarea name="catatan" id="catatan" cols="55" rows="8"></textarea><br><br>
+
+            <br><br><button type ="submit">kirim pesanan</button>
+
+    </form>
+ </section>
+
+ <!-- section contact -->
+<section id="contact">
+    <h3>Kontak Kami</h3>
+    <p>🕹️  JL, Sukamakmur, Kab. Jonggol, Jawa Barat</p>
+    <p>📞  <a href="https://wa.me/6285353110584?text=HAII!!!%20Saya%20Mau%20Pesan%20Pizza!!!" target="_blank">+62 853-5311-0584</a></p>
+    <p>✉️  <a href="mailto:dolehjawa@gmail.com">dolehjawa@gmail.com</a></p>
+</section>
+
+<!-- Footer -->
+ <footer>
+    <p> &copy;  Doleh pizza 2026, Resrved All Rights Reserved</p>
+ </footer>
+
+</body>
+</html>
